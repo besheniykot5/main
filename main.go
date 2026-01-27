@@ -83,7 +83,7 @@ func initExerciseDatabase() {
 
 func main() {
 	// Загрузка конфигурации
-	token := os.Getenv("8435705924:AAHb6OCeqDI03K673ZkPqE8uxvhr_-GbRto")
+	token := "8435705924:AAHb6OCeqDI03K673ZkPqE8uxvhr_-GbRto"
 	if token == "" {
 		log.Fatal("TELEGRAM_BOT_TOKEN не установлен")
 	}

@@ -1,0 +1,13 @@
+{
+  "6539115598": {
+    "id": 6539115598,
+    "username": "",
+    "first_name": "Фёдор",
+    "last_name": "",
+    "is_registered": true,
+    "state": "main_menu",
+    "temp_data": {
+      "selected_day": "Вторник"
+    }
+  }
+}
